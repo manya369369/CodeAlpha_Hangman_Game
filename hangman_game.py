@@ -3,6 +3,7 @@ List=["Hello","Race","Turtle","Pen","Uncle"]
 max=6
 selected_word=random.choice(List).lower()
 secret_word=["_"]*len(selected_word)
+print("Welcome to Hangman Game!")
 while max>0:
     current_display="".join(secret_word)
     print(f"Current Status:{current_display}")
@@ -18,7 +19,9 @@ while max>0:
      else:
         max-=1
     else:
+       print(f"Congratulations!The word was {selected_word}")
        print("You Win!")
        break           
 else:
    print("Game Over")
+   print(f"The word was {selected_word}")
